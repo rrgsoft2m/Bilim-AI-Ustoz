@@ -1,0 +1,118 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-primary: #2563EB;
+  --color-secondary: #6366F1;
+  --color-accent: #14B8A6;
+  --color-surface: #F8FAFC;
+  --color-ink: #0F172A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    color: #0F172A;
+    background-color: #F8FAFC;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.prose-bilim {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: #1E293B;
+}
+
+.prose-bilim p {
+  margin-bottom: 0.75rem;
+}
+
+.prose-bilim p:last-child {
+  margin-bottom: 0;
+}
+
+.prose-bilim ul,
+.prose-bilim ol {
+  margin: 0.5rem 0 0.75rem 1.25rem;
+}
+
+.prose-bilim ul {
+  list-style-type: disc;
+}
+
+.prose-bilim ol {
+  list-style-type: decimal;
+}
+
+.prose-bilim li {
+  margin-bottom: 0.3rem;
+}
+
+.prose-bilim strong {
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.prose-bilim code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background-color: #F1F5F9;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+  color: #0F172A;
+}
+
+.prose-bilim pre {
+  background-color: #0F172A;
+  color: #F8FAFC;
+  padding: 0.875rem 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+}
+
+.prose-bilim pre code {
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.prose-bilim h1,
+.prose-bilim h2,
+.prose-bilim h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: #0F172A;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.prose-bilim h2 {
+  font-size: 1.1rem;
+}
+
+.prose-bilim h3 {
+  font-size: 1rem;
+}
+
+.prose-bilim blockquote {
+  border-left: 2px solid #CBD5E1;
+  padding-left: 0.875rem;
+  color: #475569;
+  margin: 0.75rem 0;
+}

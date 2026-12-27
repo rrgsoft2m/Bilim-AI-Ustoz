@@ -1,0 +1,6 @@
+{
+  "name": "BILIM AI",
+  "description": "Bilim olishning yangi avlodi — 5–11-sinf o‘quvchilari uchun shaxsiy AI ustoz, adaptiv testlar va bilim tahlili platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
